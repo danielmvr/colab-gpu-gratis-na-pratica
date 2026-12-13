@@ -1,0 +1,17 @@
+{
+  "exemplos": 32,
+  "acertos": 25,
+  "acerto": 0.78125,
+  "revisoes": 9,
+  "limiar_margem": 0.07,
+  "hardware": {
+    "cpu": "Intel64 Family 6 Model 165 Stepping 5, GenuineIntel",
+    "threads_torch": 4,
+    "gpu": null,
+    "torch": "2.8.0+cpu"
+  },
+  "dispositivo": "cpu",
+  "preparo_s": 16.50547,
+  "modelo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "revisao_modelo": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+}

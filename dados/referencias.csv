@@ -1,0 +1,25 @@
+﻿id,texto,fila_rotulada
+REF-001,Uma pessoa pediu ajuda para viajar com cadeira de rodas.,atendimento
+REF-002,A temperatura do motor subiu e vazou líquido no chão.,manutenção
+REF-003,O fornecedor solicitou a confirmação do pagamento da nota fiscal.,financeiro
+REF-004,A filial pediu o comprovante de transferência para o prestador.,financeiro
+REF-005,O usuário quer saber o ponto mais próximo do terminal.,atendimento
+REF-006,Não há tripulante confirmado para o carro extra da tarde.,escala
+REF-007,O passageiro procurou a empresa para agradecer o motorista.,atendimento
+REF-008,Quem assume o volante no plantão do feriado?,escala
+REF-009,Houve reclamação porque o motorista não parou no ponto.,atendimento
+REF-010,Um cliente reclamou do comportamento do cobrador.,atendimento
+REF-011,A porta traseira não fecha e a luz vermelha continua acesa.,manutenção
+REF-012,Uma passageira esqueceu uma mochila azul dentro do carro.,atendimento
+REF-013,O valor do boleto veio diferente do que consta no contrato.,financeiro
+REF-014,O condutor do primeiro horário avisou que faltará amanhã.,escala
+REF-015,Dois colegas pediram troca de turno no domingo.,escala
+REF-016,O motor perdeu potência na subida e soltou fumaça.,manutenção
+REF-017,Falta conciliar o repasse da bilhetagem com a conta bancária.,financeiro
+REF-018,A catraca travou quando o veículo saiu da garagem.,manutenção
+REF-019,A arrecadação em espécie ficou abaixo do valor no extrato.,financeiro
+REF-020,Precisamos de alguém para assumir a dupla jornada no sábado.,escala
+REF-021,O motorista reserva pode cobrir a saída das seis.,escala
+REF-022,O pedal de freio vibra quando o carro para no pátio.,manutenção
+REF-023,O pneu dianteiro apresenta uma bolha perto da lateral.,manutenção
+REF-024,A operadora precisa devolver uma tarifa debitada duas vezes.,financeiro

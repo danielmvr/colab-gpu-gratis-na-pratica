@@ -1,0 +1,33 @@
+﻿id,texto,fila_rotulada,fila_sugerida,segunda_fila,similaridade,margem,revisao_humana,acertou
+CH-001,O cartão foi cobrado duas vezes e o passageiro pediu estorno.,financeiro,financeiro,atendimento,0.60741,0.11385,não,sim
+CH-002,O ar do salão não esfria e o ventilador dá trancos.,manutenção,manutenção,escala,0.42834,0.24352,não,sim
+CH-003,Confirmar quem está disponível para dirigir na madrugada de domingo.,escala,escala,atendimento,0.73213,0.21321,não,sim
+CH-004,Um condutor quer trocar de dia e perguntou pelo adicional do feriado.,escala,escala,atendimento,0.73292,0.11556,não,sim
+CH-005,O fechamento da tesouraria indica diferença de 38 reais.,financeiro,financeiro,atendimento,0.3323,0.14312,não,sim
+CH-006,Redistribuir os turnos do terminal sul por causa das férias.,escala,escala,atendimento,0.46068,0.08584,não,sim
+CH-007,Uma passageira quer falar sobre o comportamento do condutor e também citou a tarifa.,atendimento,atendimento,escala,0.79122,0.20687,não,sim
+CH-008,O pneu raspou na lataria; a próxima saída precisa de outro carro.,manutenção,manutenção,escala,0.73058,0.19905,não,sim
+CH-009,O usuário relatou que o ônibus não parou depois que fez sinal.,atendimento,atendimento,manutenção,0.43204,0.11293,não,sim
+CH-010,O reserva pode antecipar o início do turno em uma hora?,escala,escala,financeiro,0.41092,0.10666,não,sim
+CH-011,Em qual plataforma embarco para a linha que vai ao hospital?,atendimento,escala,atendimento,0.4238,0.05894,sim,não
+CH-012,A pessoa da primeira saída vai ao médico; precisamos de substituto.,escala,atendimento,escala,0.41,0.02384,sim,não
+CH-013,Conferir o valor devolvido pela operadora de bilhetes neste mês.,financeiro,financeiro,atendimento,0.67848,0.26438,não,sim
+CH-014,"O carro extra está pronto, falta confirmar o nome ao volante.",escala,manutenção,atendimento,0.62752,0.03631,sim,não
+CH-015,A empresa de pneus pediu comprovante do depósito da última fatura.,financeiro,atendimento,financeiro,0.50064,0.00533,sim,não
+CH-016,Uma pessoa cega pediu informação sobre o ponto de desembarque.,atendimento,atendimento,escala,0.47341,0.10126,não,sim
+CH-017,O condutor não recebeu o valor do plantão de terça.,financeiro,atendimento,manutenção,0.51495,0.03951,sim,não
+CH-018,O limpador de para-brisa parou em meio à chuva.,manutenção,manutenção,atendimento,0.45888,0.21831,não,sim
+CH-019,Há dois condutores listados para a mesma viagem e nenhum para a seguinte.,escala,escala,atendimento,0.69778,0.14479,não,sim
+CH-020,O grupo de passageiros pediu uma explicação pela viagem cancelada.,atendimento,atendimento,escala,0.53144,0.05354,sim,sim
+CH-021,Notaram óleo embaixo do ônibus antes da vistoria.,manutenção,manutenção,atendimento,0.37059,0.0569,sim,sim
+CH-022,Uma cliente deixou o guarda-chuva no assento do fundo.,atendimento,atendimento,manutenção,0.46357,0.08347,não,sim
+CH-023,O cliente quer deixar um elogio para quem dirigiu o carro 18.,atendimento,atendimento,escala,0.67508,0.1942,não,sim
+CH-024,O elevador para cadeira de rodas não recolhe ao final do teste.,manutenção,atendimento,manutenção,0.34184,0.05875,sim,não
+CH-025,A oficina enviou duas notas fiscais para o mesmo serviço.,financeiro,financeiro,atendimento,0.43446,0.26498,não,sim
+CH-026,A luz de bateria acendeu e o painel piscou na garagem.,manutenção,manutenção,atendimento,0.5569,0.35589,não,sim
+CH-027,O vencimento do boleto dos uniformes precisa ser renegociado.,financeiro,financeiro,escala,0.50368,0.13482,não,sim
+CH-028,A catraca travou e gerou uma tarifa extra que precisa ser devolvida.,financeiro,financeiro,atendimento,0.63663,0.26223,não,sim
+CH-029,Quem cobre a viagem das 22h se a dupla chegar atrasada?,escala,escala,atendimento,0.67929,0.34631,não,sim
+CH-030,Um usuário perdeu a conexão quando o carro foi recolhido por falha.,atendimento,atendimento,manutenção,0.55678,0.10661,não,sim
+CH-031,O carro 29 faz um estalo forte no eixo ao dobrar a esquina.,manutenção,manutenção,atendimento,0.58612,0.19623,não,sim
+CH-032,A porta prensou uma bolsa. O carro deve passar por inspeção.,manutenção,atendimento,manutenção,0.61893,0.0272,sim,não

@@ -1,0 +1,5 @@
+﻿dispositivo,hardware,exemplos,lote,repeticoes,mediana_s,amostras_s
+cpu,Intel(R) Xeon(R) CPU @ 2.00GHz,32,8,3,0.34769,0.39087 | 0.34247 | 0.34769
+cpu,Intel(R) Xeon(R) CPU @ 2.00GHz,256,32,3,3.38678,3.91526 | 3.38678 | 3.03916
+cuda,Tesla T4,32,8,3,0.03705,0.04034 | 0.03705 | 0.03525
+cuda,Tesla T4,256,32,3,0.10926,0.11796 | 0.10926 | 0.09380

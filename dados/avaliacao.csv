@@ -1,0 +1,33 @@
+﻿id,texto,fila_rotulada
+CH-001,O cartão foi cobrado duas vezes e o passageiro pediu estorno.,financeiro
+CH-002,O ar do salão não esfria e o ventilador dá trancos.,manutenção
+CH-003,Confirmar quem está disponível para dirigir na madrugada de domingo.,escala
+CH-004,Um condutor quer trocar de dia e perguntou pelo adicional do feriado.,escala
+CH-005,O fechamento da tesouraria indica diferença de 38 reais.,financeiro
+CH-006,Redistribuir os turnos do terminal sul por causa das férias.,escala
+CH-007,Uma passageira quer falar sobre o comportamento do condutor e também citou a tarifa.,atendimento
+CH-008,O pneu raspou na lataria; a próxima saída precisa de outro carro.,manutenção
+CH-009,O usuário relatou que o ônibus não parou depois que fez sinal.,atendimento
+CH-010,O reserva pode antecipar o início do turno em uma hora?,escala
+CH-011,Em qual plataforma embarco para a linha que vai ao hospital?,atendimento
+CH-012,A pessoa da primeira saída vai ao médico; precisamos de substituto.,escala
+CH-013,Conferir o valor devolvido pela operadora de bilhetes neste mês.,financeiro
+CH-014,"O carro extra está pronto, falta confirmar o nome ao volante.",escala
+CH-015,A empresa de pneus pediu comprovante do depósito da última fatura.,financeiro
+CH-016,Uma pessoa cega pediu informação sobre o ponto de desembarque.,atendimento
+CH-017,O condutor não recebeu o valor do plantão de terça.,financeiro
+CH-018,O limpador de para-brisa parou em meio à chuva.,manutenção
+CH-019,Há dois condutores listados para a mesma viagem e nenhum para a seguinte.,escala
+CH-020,O grupo de passageiros pediu uma explicação pela viagem cancelada.,atendimento
+CH-021,Notaram óleo embaixo do ônibus antes da vistoria.,manutenção
+CH-022,Uma cliente deixou o guarda-chuva no assento do fundo.,atendimento
+CH-023,O cliente quer deixar um elogio para quem dirigiu o carro 18.,atendimento
+CH-024,O elevador para cadeira de rodas não recolhe ao final do teste.,manutenção
+CH-025,A oficina enviou duas notas fiscais para o mesmo serviço.,financeiro
+CH-026,A luz de bateria acendeu e o painel piscou na garagem.,manutenção
+CH-027,O vencimento do boleto dos uniformes precisa ser renegociado.,financeiro
+CH-028,A catraca travou e gerou uma tarifa extra que precisa ser devolvida.,financeiro
+CH-029,Quem cobre a viagem das 22h se a dupla chegar atrasada?,escala
+CH-030,Um usuário perdeu a conexão quando o carro foi recolhido por falha.,atendimento
+CH-031,O carro 29 faz um estalo forte no eixo ao dobrar a esquina.,manutenção
+CH-032,A porta prensou uma bolsa. O carro deve passar por inspeção.,manutenção
